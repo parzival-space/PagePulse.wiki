@@ -19,6 +19,8 @@ If you want to add your services and edit the database settings you have to crea
 Just create a copy of the included ``application-example.properties`` file and rename it to ``application.properties``.
 After that, just adjust it according to your needs.
 
+If you want a list of all the properties and what they do, go to the [Configuration](https://github.com/parzival-space/pagepulse/wiki/Configuration) section of this wiki.
+
 ## Running PagePulse
 Starting this app is just like starting any normal .jar file:
 ```bash
